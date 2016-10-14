@@ -10,23 +10,23 @@ Install CallingViewer
 Run CallingViewer
 -----------------
 1. config configuration.yml file, specify host, port or log_level
-```yaml
-app_debug: true
+   ```yaml
+   app_debug: true
 
-# LOG_LEVEL
-# a value of (NOSET, DEBUG, INFO, WARNING, ERROR, CRITICAL)
-# default NOSET
-log_level: DEBUG
+   # LOG_LEVEL
+   # a value of (NOSET, DEBUG, INFO, WARNING, ERROR, CRITICAL)
+   # default NOSET
+   log_level: DEBUG
 
-server_host: 127.0.0.1
-server_port: 9009
+   server_host: 127.0.0.1
+   server_port: 9009
 
-db_type: bsddb
+   db_type: bsddb
 
-# DATA_PATH
-# a path for all data
-# data_path: /home/breeze/Develop/CallingViewer/DATA
-```
+   # DATA_PATH
+   # a path for all data
+   # data_path: /home/breeze/Develop/CallingViewer/DATA
+   ```
 2. python CallingViewer.py # start CallingViewer service
 3. open browser with http://localhost:9009
 
