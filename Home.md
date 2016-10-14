@@ -10,6 +10,23 @@ Install CallingViewer
 Run CallingViewer
 -----------------
 1. config configuration.yml file, specify host, port or log_level
+```yaml
+app_debug: true
+
+# LOG_LEVEL
+# a value of (NOSET, DEBUG, INFO, WARNING, ERROR, CRITICAL)
+# default NOSET
+log_level: DEBUG
+
+server_host: 127.0.0.1
+server_port: 9009
+
+db_type: bsddb
+
+# DATA_PATH
+# a path for all data
+# data_path: /home/breeze/Develop/CallingViewer/DATA
+```
 2. python CallingViewer.py # start CallingViewer service
 3. open browser with http://localhost:9009
 4. add a golang project, click the Add button at bottom-left, fill the form then click Add
@@ -17,6 +34,15 @@ Run CallingViewer
  * Project Path: is the root directory path will be the root of the left tree view
  * Go Path: is the environment variable $GOPATH for the Project, eg: /home/user/work/project:/home/user/work/lib
  * Main Path: is the golang Project's main source file path, which file is what you want to analyze, eg: /home/user/work/project/main.go
+
+   ex: github.com/flike/idgo fill the form like bellow
+
 5. after add a golang project, you can see the project's tree view left
+
+      
+
 6. type method's name into search input, click Search button, you can get the calling view, if you want the called view, you can select the "Called" option, then click Search button
-7. you can type keyword in the "Filter" input, so, it will just display the result with the keyword
+
+   
+
+7. you can type keyword in the "Filter" input, so, it will just display the result contained the keyword
